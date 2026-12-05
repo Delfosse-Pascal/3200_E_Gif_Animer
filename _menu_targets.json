@@ -1,0 +1,19 @@
+{
+  "_comment": "Cross-build memory (§4 bis). Verified pre-flight. Excluded from livrable (underscore-prefixed). Generator reads this as single source of truth for the main menu. Re-validate each build; if a URL turns 404, alert + find new match in index_links.js.",
+  "base": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/",
+  "catalog_source": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index_links.js",
+  "verified_date": "2026-06-03",
+  "menu": [
+    { "label": "Accueil",         "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html",                          "http": "200", "source": "racine (index_links.js #1)",        "active": true,  "fallback": false },
+    { "label": "Menu Rapide",     "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html",                          "http": "200", "source": "fallback racine documente (aucun equivalent)", "active": false, "fallback": true },
+    { "label": "Aleatoire",       "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/sitealeatoire/index.html",            "http": "200", "source": "index_links.js #230",              "active": false, "fallback": false },
+    { "label": "Mes Bannieres",   "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Bannieres_De_Pascal/index.html",  "http": "200", "source": "index_links.js #373",              "active": false, "fallback": false },
+    { "label": "Musique Pascal",  "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/La_Musique_Libre/index.html",         "http": "200", "source": "index_links.js #209",              "active": false, "fallback": false },
+    { "label": "Menu Sociaux",    "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/menusociaux/index.html",              "http": "200", "source": "index_links.js #300",              "active": false, "fallback": false },
+    { "label": "Mon Arts",        "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Toiles_De_Pascal/index.html",     "http": "200", "source": "index_links.js #203",              "active": false, "fallback": false },
+    { "label": "Video en ligne",  "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Video_En_Ligne/index.html",           "http": "200", "source": "index_links.js #250",              "active": false, "fallback": false },
+    { "label": "Clips Video",     "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/clipenligne/index.html",              "http": "200", "source": "index_links.js #152",              "active": false, "fallback": false },
+    { "label": "Folie De Pascal", "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Index_De_Folie_De_Pascal/index.html", "http": "200", "source": "index_links.js #584",              "active": false, "fallback": false },
+    { "label": "Illution Optique","url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/300_illusions_Optiques/index.html",   "http": "200", "source": "index_links.js #425",              "active": false, "fallback": false }
+  ]
+}
